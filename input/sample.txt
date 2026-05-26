@@ -1,0 +1,4 @@
+Hello Hadoop, hello MapReduce.
+Hadoop processes big data.
+MapReduce counts words; Hadoop counts words.
+Data data data grows, and Hadoop scales.

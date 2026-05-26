@@ -1,0 +1,5 @@
+target/
+output/
+.mvn/apache-maven-*/
+.mvn/apache-maven-*.zip
+.mvn/hadoop/
